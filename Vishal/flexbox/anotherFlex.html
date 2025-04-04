@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>another flex</title>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    html body {
+        width: 100vw;
+        height: 100vh;
+        background-color: rgb(201, 123, 27);
+    }
+    .main{
+        width: 100%;
+        height: 100%;
+        background-color: rgb(2, 34, 29);
+    }
+    .box-one{
+        width: 100%;
+        height: 33%;
+        background-color: rgb(238, 146, 239);
+        display: flex;
+    }.box-one-one{
+        width: 33%;
+        height: 100%;
+        background-color: rgb(154, 205, 205);
+        border: 2px solid;
+    }
+    .box-one-two{
+        width: 33%;
+        height: 100%;
+        background-color: rgb(152, 105, 241);
+        border: 2px solid;
+    }
+    .box-one-three{
+        width: 33%;
+        height: 100%;
+        background-color: rgb(181, 255, 85);
+        border: 2px solid;
+     
+    }
+.box-two-one{
+        width: 80%;
+        height: 100%;
+        background-color: rgb(152, 164, 107);
+        border: 2px solid;
+    }
+    .box-two-two{
+        width: 90%;
+        height: 100%;
+        background-color: rgb(7, 3, 28);
+        border: 2px solid;
+    }
+    .box-two-three{
+        width: 33%;
+        height: 100%;
+        background-color: rgb(177, 182, 171);
+        border: 2px solid;
+    }
+    .box-two{
+        width: 100%;
+        height: 100%;
+        background-color: rgb(255, 0, 55);
+        display: flex;
+    }
+    .box-three{
+        width: 100%;
+        height: 33%;
+        background-color: rgb(213, 94, 43);
+        display: flex;
+    }
+    .box-three-one{
+        width: 33%;
+        height: 33%;
+        background-color: rgb(14, 17, 17);
+        border: 2px solid;
+    }
+    .box-three-two{
+        width: 33%;
+        height: 33%;
+        background-color: rgb(159, 144, 252);
+        border: 2px solid;
+    }
+    .box-three-three{
+        width: 33%;
+        height: 33%;
+        background-color: rgb(33, 236, 125);
+        border: 2px solid;
+    }
+    .box-centred{
+        width: 200px;
+        height: 200px;
+        background-color: wheat;
+        justify-content: center;
+        align-items: center;
+        margin: 50px;
+        
+    }
+</style>
+
+<body>
+    <div class="main">
+        <div class="box-one">
+            <div class="box-one-one"></div>
+            <div class="box-one-two"></div>
+            <div class="box-one-three">
+                <div  style="margin-left: 120px;margin-bottom: 120px;" class="box-centred">
+
+                </div>
+            </div>
+        </div>
+        <div class="box-two">
+            <div class="box-two-one"></div>
+            <div class="box-two-two"></div>
+        </div>
+        <div class="box-three">
+            <div class="box-three-one"></div>
+            <div class="box-three-two"></div>
+</div>
+        </div>
+    </div>
+</body>
+
+</html>

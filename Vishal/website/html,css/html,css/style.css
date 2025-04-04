@@ -1,0 +1,15 @@
+.sec1 {
+  height: 100%;
+  width: 100%;
+  background-color: #fff;
+}
+.table1 {
+  height: 70vh;
+  width: 80vh;
+  border-style: solid;
+}
+.table2 {
+  height: 25vh;
+  width: 80vh;
+  border-style: solid;
+}

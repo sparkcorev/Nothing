@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html body {
+     height: 100vh;
+     width: 100vw;
+}
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Poppins;
+  }
+  table {
+    height: 100vh;
+    width: 100vw;
+    border-collapse: collapse;
+  }
+  tr td {
+    font-size: x-large;
+    border-style: solid;
+    border-collapse: collapse;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+  }

@@ -1,0 +1,57 @@
+* {
+  padding: 0;
+  width: 0;
+  box-sizing: border-box;
+}
+
+.main {
+  background-color: white;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+}
+.box-one {
+  background: red;
+  width: 25vw;
+  height: 100vh;
+}
+.box-ek {
+  background-color: #665959;
+  width: 44vh;
+  height: 25vh;
+}
+.box-do {
+  background-color: #652727;
+  width: 44vh;
+  height: 25vh;
+}
+.box-teen {
+  background-color: #5dae1f;
+  width: 44vh;
+  height: 25vh;
+}
+.box-char {
+  background-color: #c9274d;
+  width: 44vh;
+  height: 25vh;
+}
+.box-two {
+  background-color: red;
+  width: 25vw;
+  height: 100vh;
+}
+.boxy-ek{
+  background-color: rgb(219, 68, 68);
+  width: 25vw;
+  height: 100vh;
+}
+.boxy-three{
+  background-color: rgb(100, 1, 1);
+  width: 25vw;
+  height: 100vh;
+}
+.boxy-two{
+  background-color: rgb(199, 10, 10);
+  width: 25vw;
+  height: 100vh;
+}

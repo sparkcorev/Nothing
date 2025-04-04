@@ -1,0 +1,13 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+table {
+    background-color: rgba(11, 122, 122, 0.463);
+    border-collapse: collapse;
+    height: 100vh;
+    width: 100vw;
+}
+tr, td {
+    border-style: solid;
+}
